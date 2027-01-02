@@ -32,8 +32,8 @@ spec:
               value: "http://ollama:11434"
             - name: LLM_MODEL
               value: "qwen2.5:3b"
-            - name: LLM_TIMEOUT_SECONDS
-              value: "180"
+            - name: LLM_GATEWAY_TIMEOUT
+              value: "60"
           securityContext:
             allowPrivilegeEscalation: false
             capabilities:
